@@ -1,0 +1,8 @@
+[package]
+name = "tiso"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+tiso-core.workspace = true

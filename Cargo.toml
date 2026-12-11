@@ -1,0 +1,12 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+edition = "2024"
+version = "0.0.1"
+license = "MIT"
+
+[workspace.dependencies]
+tiso-core = { path = "crates/core" } 
+
